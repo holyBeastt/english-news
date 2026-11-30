@@ -59,3 +59,4 @@ See [docs/development-setup.md](docs/development-setup.md) for running the FastA
 - [Deployment & Backups](docs/deployment.md)
 - [Architecture Decisions](docs/decisions/0001-monorepo-and-modular-monolith.md)
 - [Open Decisions Log](docs/decisions/0002-open-decisions-log.md)
+# english-news
