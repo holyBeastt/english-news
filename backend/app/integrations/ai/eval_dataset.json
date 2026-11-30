@@ -1,0 +1,32 @@
+[
+  {
+    "id": "eval-001",
+    "title": "Cities Expand Protected Bike Lanes to Lower Commute Emissions",
+    "source_name": "Urban Transit Wire",
+    "excerpt": "Several municipal governments reported a rise in daily bicycle commuting after connecting protected bike corridors to rail stations.",
+    "target_level": "A2",
+    "expected_min_words": 20,
+    "expected_min_vocab": 2,
+    "expected_min_quizzes": 2
+  },
+  {
+    "id": "eval-002",
+    "title": "Grid Operators Test Long-Duration Iron-Air Batteries",
+    "source_name": "Clean Energy Review",
+    "excerpt": "Utility engineers are evaluating multi-day storage facilities designed to balance seasonal wind variability and reduce peak fossil generation.",
+    "target_level": "B2",
+    "expected_min_words": 20,
+    "expected_min_vocab": 3,
+    "expected_min_quizzes": 2
+  },
+  {
+    "id": "eval-003",
+    "title": "Linguists Examine How Readability Shapes Second-Language Retention",
+    "source_name": "Education Research Journal",
+    "excerpt": "Empirical classroom studies suggest that graded authentic texts paired with contextualized vocabulary exercises improve comprehension without discouraging learners.",
+    "target_level": "C1",
+    "expected_min_words": 20,
+    "expected_min_vocab": 3,
+    "expected_min_quizzes": 2
+  }
+]
